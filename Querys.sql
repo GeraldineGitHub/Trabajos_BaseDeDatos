@@ -1,0 +1,21 @@
+-- 
+-- Autor: Mendoza, Dante.
+-- Fecha: 24/03/2024
+--
+-- =====================================================================
+--                 Operaciones basicas en SQL.                     
+-- =====================================================================
+--
+-- Utilizaremos la base de datos "Libre Compra" para los ejemplos citados.
+--
+-- Modelo Relacional de la base de datos:
+-- Clientes  (id_cli, nom_cli, loc_cli, email_cli) 
+-- Facturas  (num_fac, fec_fac, imp_fac, id_cli)
+-- Detalles  (num_fac, cod_art, cant_det) 
+-- Art�culos (cod_art, cod_rub, descrip_art, stock_art, precio_art)
+-- Rubros    (cod_rub, nom_rub) 
+
+-- =====================================================================
+-- Consultas.
+-- =====================================================================
+
